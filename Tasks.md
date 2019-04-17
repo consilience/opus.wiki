@@ -1,2 +1,0 @@
- - [ ] Page titles, wiki titles and space titles should all be h1 tagged at the top.
- - [ ] At the teams/team/spaces/space/wikis/wiki/page endpoint, there should be a list of all pages within the current wiki.
